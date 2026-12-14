@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="github-banner.png" width="100%" alt="Abdullah Developer Banner"/>
+</div>
 <div align="center">
 
 # 👋 Hi, I'm Abdullah
