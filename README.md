@@ -1,16 +1,82 @@
-## Hi there 👋
 
-<!--
-**abdullah-pro-dev/abdullah-pro-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 👋 Hi, I'm Abdullah
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Independent Software & Mobile App Developer
+
+**Building Ideas Into Digital Solutions.**
+
+I develop modern, user-friendly and practical
+applications with a focus on quality, performance
+and great user experiences.
+
+[![GitHub](https://img.shields.io/badge/GitHub-abdullah--pro--dev-181717?style=for-the-badge&logo=github)](https://github.com/abdullah-pro-dev)
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm an independent developer passionate about
+software engineering, mobile technology and
+building digital products.
+
+My goal is to transform ideas into useful,
+reliable and user-friendly applications.
+
+- 📱 Interested in Android and iOS development
+- 💻 Exploring modern software technologies
+- 🧩 Focused on practical problem solving
+- 📚 Always learning and improving
+- 🎯 Interested in building real-world applications
+
+## 💡 What I Build
+
+| Category | Development Focus |
+|---|---|
+| Mobile Applications | Android & iOS |
+| Business Applications | Management & Productivity |
+| Social Applications | Communication & Networking |
+| Utility Applications | Everyday Digital Tools |
+| Web Applications | Modern Web Experiences |
+| Backend Development | APIs & Database Integration |
+
+## 🛠️ Technologies & Tools
+
+*Technologies will be added here as I develop and
+work with them.*
+
+## 📂 Featured Projects
+
+Coming soon! This section will showcase my
+applications, experiments and development projects.
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdullah-pro-dev&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah-pro-dev&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🎯 My Goals
+
+- Build useful and innovative applications
+- Improve software architecture skills
+- Write clean and maintainable code
+- Explore new technologies
+- Contribute to the developer community
+
+## 🤝 Let's Connect
+
+- GitHub: [@abdullah-pro-dev](https://github.com/abdullah-pro-dev)
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile!**
+
+*Turning ideas into technology.*
+
+</div>
