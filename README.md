@@ -43,10 +43,34 @@ reliable and user-friendly applications.
 | Web Applications | Modern Web Experiences |
 | Backend Development | APIs & Database Integration |
 
+
 ## 🛠️ Technologies & Tools
 
-*Technologies will be added here as I develop and
-work with them.*
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,dart,js,ts,cpp" />
+</p>
+
+### Mobile App Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,swift" />
+</p>
+
+### Web Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
+</p>
+
+### Backend & Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase,mongodb,mysql" />
+</p>
+
+### Development Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+</p>
+
 
 ## 📂 Featured Projects
 
