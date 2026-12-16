@@ -65,17 +65,19 @@ h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.05;letter-spacing:-.02em}
 .focus div{padding:14px 16px}
 .focus b{display:block}.focus span{color:var(--mut);font-size:.9rem}
 /* products */
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
 .prod{padding:0;overflow:hidden}
-.shot{height:250px;display:grid;place-items:center;background:linear-gradient(160deg,rgba(59,130,246,.22),rgba(139,92,246,.22))}
+.shot{aspect-ratio:2/1;overflow:hidden;display:grid;place-items:center;background:linear-gradient(160deg,rgba(59,130,246,.22),rgba(139,92,246,.22))}
 .phone{width:122px;height:210px;border-radius:22px;border:3px solid #26304a;background:#0d1322;padding:12px 9px;display:grid;gap:7px;align-content:start;box-shadow:0 14px 34px rgba(0,0,0,.5)}
 .phone span{display:block;border-radius:6px;background:rgba(255,255,255,.1);height:12px}
 .phone span:first-child{height:44px;background:var(--grad)}
 .phone span:nth-child(2){width:70%}
-.shot img{width:100%;height:100%;object-fit:cover}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
 .pb{padding:22px}
 .pb h3{margin-bottom:6px}.pb p{color:var(--mut);font-size:.93rem;margin-bottom:12px}
-.pb ul{padding-left:18px;color:#cbd5f5;font-size:.9rem;margin-bottom:14px}
+.pb ul{list-style:none;padding:0;color:#cbd5f5;font-size:.9rem;margin-bottom:16px;display:grid;gap:8px}
+.pb li{position:relative;padding-left:24px}
+.pb li::before{content:"✓";position:absolute;left:0;top:0;color:#60a5fa;font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
 .chip{font-size:.74rem;padding:3px 10px;border-radius:99px;background:rgba(99,102,241,.16);color:#c7d2fe}
 .acts{display:flex;gap:8px;flex-wrap:wrap}
@@ -108,7 +110,7 @@ footer .logo{color:var(--tx);font-size:1.1rem}
 </head>
 <body>
 <header><div class="wrap"><nav aria-label="Main">
- <a class="logo" href="#home">ABDULLAH</a>
+ <a class="logo" href="#home">ABDULLAH ZAFAR</a>
  <button class="burger" aria-label="Toggle menu" aria-expanded="false" id="bg">☰</button>
  <div class="links" id="lk">
   <a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#products">My Products</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
@@ -119,7 +121,7 @@ footer .logo{color:var(--tx);font-size:1.1rem}
 <section class="hero" id="home"><div class="wrap">
  <div>
   <div class="avail"><span class="dot"></span>Available for Freelance Projects</div>
-  <h1><span class="grad">ABDULLAH</span></h1>
+  <h1><span class="grad">ABDULLAH ZAFAR</span></h1>
   <div class="role">App Developer &amp; Digital Product Creator</div>
   <div class="tag">“Turning Ideas Into Powerful Digital Products.”</div>
   <p class="s">I develop modern, user-friendly applications and innovative digital products designed to make everyday tasks easier and businesses smarter.</p>
@@ -161,7 +163,6 @@ footer .logo{color:var(--tx);font-size:1.1rem}
  <div class="eyebrow">My Products</div><h2>Apps &amp; digital <span class="grad">products</span></h2>
  <p class="sub">Products I’ve built and published. Buttons with no link are disabled automatically.</p>
  <div class="products" id="productGrid"></div>
- <div class="note">These cards are sample placeholders, not real products. Replace them in the <code>PRODUCTS</code> list at the bottom of this file.</div>
 </div></section>
 
 <section id="projects"><div class="wrap">
@@ -185,7 +186,7 @@ footer .logo{color:var(--tx);font-size:1.1rem}
  <div class="eyebrow">Contact</div><h2>Get in <span class="grad">touch</span></h2>
  <div class="contact rv">
   <div>
-   <p><b style="color:#fff;font-size:1.2rem">Abdullah </b></p>
+   <p><b style="color:#fff;font-size:1.2rem">Abdullah Zafar</b></p>
    <p>Email: <a href="mailto:abdullah.zafar52@gmail.com" style="color:#93b4ff">abdullah.zafar52@gmail.com</a></p>
    <div class="cta" style="margin-top:18px">
     <a class="btn pri" href="mailto:abdullah.zafar52@gmail.com">Email Me</a>
@@ -206,13 +207,13 @@ footer .logo{color:var(--tx);font-size:1.1rem}
 </main>
 
 <footer><div class="wrap">
- <div class="logo">ABDULLAH</div>
+ <div class="logo">ABDULLAH ZAFAR</div>
  <div>App Developer &amp; Digital Product Creator</div>
  <div class="fl">
   <a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#products">My Products</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
  </div>
  <div class="fl"><a href="https://github.com/abdullah-pro-dev" target="_blank" rel="noopener">GitHub</a><a data-upwork target="_blank" rel="noopener">Upwork</a><a href="mailto:abdullah.zafar52@gmail.com">Email</a></div>
- <div>© <span id="yr"></span> Abdullah. All rights reserved.</div>
+ <div>© <span id="yr"></span> Abdullah Zafar. All rights reserved.</div>
 </div></footer>
 
 <script>
