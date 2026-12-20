@@ -167,9 +167,8 @@ footer .logo{color:var(--tx);font-size:1.1rem}
 
 <section id="projects"><div class="wrap">
  <div class="eyebrow">Projects</div><h2>Development <span class="grad">projects</span></h2>
- <p class="sub">A gallery of things I’ve built, with code on GitHub.</p>
+ <p class="sub">Apps I’ve worked on, with links to Google Play.</p>
  <div class="grid" id="projectGrid"></div>
- <div class="note">Sample placeholders. Add yours in the <code>PROJECTS</code> list.</div>
 </div></section>
 
 <section id="hire"><div class="wrap"><div class="hire rv">
@@ -269,9 +268,10 @@ const PRODUCTS = [
 ];
 
 const PROJECTS = [
- {name:"Sample Project One",desc:"Placeholder: describe the problem it solves and what you built.",tech:["JavaScript","API"],image:"",repo:"",demo:""},
- {name:"Sample Project Two",desc:"Placeholder: add your real project details here.",tech:["Python"],image:"",repo:"",demo:""},
- {name:"Sample Project Three",desc:"Placeholder: add your real project details here.",tech:["TypeScript"],image:"",repo:"",demo:""}
+ {name:"All Language Translator",desc:"A translator app with camera, photo and voice translation, using OCR to scan text from pictures and translate it across many languages.",
+  tech:["Android"],image:"translator-banner.png",play:"https://play.google.com/store/apps/details?id=com.phototranslator.cameratranslator",repo:"",demo:""},
+ {name:"Satellite Tracker - Satfinder",desc:"A satellite finder and dish alignment tool with GPS-based azimuth and elevation, compass, leveler, frequency details, weather updates and an AR mode.",
+  tech:["Android"],image:"satfinder-banner.png",play:"https://play.google.com/store/apps/details?id=com.satellitefinder.satellitetracker.dishpointer",repo:"",demo:""}
 ];
 /* ========= END EDITABLE CONTENT ========= */
 
@@ -283,7 +283,7 @@ const shot=(img,name)=>`<div class="shot">${img?`<img src="${esc(img)}" alt="${e
 
 $("#skillGrid").innerHTML=SKILLS.map(s=>`<div class="card skill rv"><div class="ic" aria-hidden="true">${s.icon}</div><small>${esc(s.cat)}</small><h3 style="font-size:1.02rem">${esc(s.name)}</h3></div>`).join("");
 $("#productGrid").innerHTML=PRODUCTS.map(p=>`<article class="card prod rv">${shot(p.image,p.name)}<div class="pb"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><ul>${p.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>${chips(p.tech)}<div class="acts">${btn("View Product",p.view,1)}${btn("Live Demo",p.demo)}${btn("Download",p.download)}</div></div></article>`).join("");
-$("#projectGrid").innerHTML=PROJECTS.map(p=>`<article class="card prod rv" style="padding:0;overflow:hidden">${shot(p.image,p.name).replace('height:250px','')}<div class="pb"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>${chips(p.tech)}<div class="acts">${btn("GitHub",p.repo)}${btn("Live Demo",p.demo)}</div></div></article>`).join("");
+$("#projectGrid").innerHTML=PROJECTS.map(p=>`<article class="card prod rv" style="padding:0;overflow:hidden">${shot(p.image,p.name)}<div class="pb"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>${chips(p.tech)}<div class="acts">${p.play?btn("Google Play",p.play,1):""}${p.repo?btn("GitHub",p.repo):""}${p.demo?btn("Live Demo",p.demo):""}${(!p.play&&!p.repo&&!p.demo)?btn("GitHub",""):""}</div></div></article>`).join("");
 
 document.querySelectorAll("[data-upwork]").forEach(a=>{a.href=UPWORK_URL;if(UPWORK_URL==="#"){a.title="Upwork URL not set yet";a.removeAttribute("target")}});
 $("#yr").textContent=new Date().getFullYear();
